@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# AI models and checkpoints
+*.bin
+*.safetensors
+*.pt
+*.pth
+checkpoints/
+models/
+.cache/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
